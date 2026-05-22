@@ -105,3 +105,201 @@ body {
     height: 30vh;
 }
 
+/* --- Added Layout Spacing, Search Bar, Categories Filters, and Rich Footer --- */
+
+/* Layout Spacer */
+.main-content {
+    flex: 1;
+    margin-top: 2rem;
+    margin-bottom: 3.5rem;
+}
+
+/* Search Bar */
+.search-bar {
+    border: 1px solid #cbd5e1;
+    border-radius: 30px;
+    padding: 0.25rem 0.5rem 0.25rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.05);
+    background-color: white;
+    max-width: 320px;
+    width: 100%;
+}
+
+.search-input {
+    border: none !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+    padding: 0.25rem 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.search-input:focus {
+    box-shadow: none !important;
+}
+
+.search-btn {
+    background-color: #fe424d !important;
+    color: white !important;
+    border-radius: 50% !important;
+    width: 28px;
+    height: 28px;
+    padding: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none !important;
+}
+
+.search-btn i {
+    font-size: 0.8rem;
+    color: white !important;
+}
+
+/* Filters Strip */
+#filters {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    align-items: center;
+    padding: 0.8rem 0;
+    gap: 1.5rem; /* Cozy layout on mobile */
+    margin-bottom: 1.5rem;
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Scrollbar hide for Safari and Chrome */
+#filters::-webkit-scrollbar {
+    display: none; 
+}
+
+/* Center on larger screens, scroll on mobile */
+@media (min-width: 768px) {
+    #filters {
+        gap: 2rem;
+    }
+}
+
+@media (min-width: 992px) {
+    #filters {
+        justify-content: safe center;
+        gap: 2.3rem; /* Perfect balanced spacing for 14 icons on desktop */
+    }
+}
+
+.filter {
+    text-align: center;
+    opacity: 0.65;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 0.4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #222222;
+    text-decoration: none !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.filter:hover {
+    opacity: 1;
+    border-bottom: 2px solid #fe424d;
+    color: #fe424d;
+    transform: translateY(-2px); /* Sleek micro-animation lift */
+}
+
+.filter i {
+    font-size: 1.3rem;
+    margin-bottom: 0.3rem;
+}
+
+.filter p {
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Rich Footer */
+.footer-wrapper {
+    border-top: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    padding: 3rem 0 1.5rem 0;
+    margin-top: auto;
+}
+
+.footer-col h6 {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.6rem;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #475569;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.footer-col ul li a:hover {
+    color: #fe424d;
+    text-decoration: underline;
+}
+
+.footer-divider {
+    border-color: #e2e8f0;
+    margin: 2rem 0 1.5rem 0;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-bottom-left {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.footer-bottom-links a {
+    text-decoration: none;
+    color: #64748b;
+    margin: 0 0.5rem;
+}
+
+.footer-bottom-links a:hover {
+    color: #fe424d;
+    text-decoration: underline;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-socials a {
+    color: #475569;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.footer-socials a:hover {
+    color: #fe424d;
+}
+
