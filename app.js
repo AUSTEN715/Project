@@ -74,10 +74,10 @@ const sessionOption = {
     },
 }
 
-// // main route
-// app.get("/", (req,res) => { 
-//     res.send("Hey I am root");
-// });
+// main route
+app.get("/", (req, res) => { 
+    res.redirect("/listings");
+});
 
 
 app.use(session(sessionOption));
